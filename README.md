@@ -58,6 +58,7 @@ Tools that try to classify whether text is AI-generated. **Treat the verdicts wi
 - [GPTZero](https://gptzero.me) - AI-text detector aimed at education.
 - [Originality.ai](https://originality.ai) - AI-detection and plagiarism checking for publishers.
 - [Pangram](https://www.pangram.com) - Commercial AI-text classifier with a published technical report and independent academic evaluations of its error rates.
+- [Coda One AI Detector](https://www.codaone.ai/ai-detector/) - Highlights sentences in a draft that read as machine-written; its results are evidence, not proof.
 - [Binoculars](https://github.com/ahans30/Binoculars) - Open-source, zero-shot detector that contrasts how two related language models score the same text (ICML 2024).
 - [Fast-DetectGPT](https://github.com/baoguangsheng/fast-detect-gpt) - Open-source, zero-shot detector based on conditional probability curvature, much faster than DetectGPT (ICLR 2024).
 - [DetectGPT](https://github.com/eric-mitchell/detect-gpt) - Reference implementation of the zero-shot method that checks whether text sits near a local peak of a model's log-probability.
