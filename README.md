@@ -56,6 +56,7 @@ Tools that flag specific tells in *your own* prose, locally or in CI.
 Tools that try to classify whether text is AI-generated. **Treat the verdicts with caution:** detectors produce frequent false positives, are easily bypassed, and should not drive high-stakes decisions about a person.
 
 - [GPTZero](https://gptzero.me) - AI-text detector aimed at education.
+- [Veyra by RubricLock](https://rubriclock.com/developers) - English text classification into human-written, AI-assisted, and AI-generated, with 100,000 free developer words monthly and no credit card required.
 - [Originality.ai](https://originality.ai) - AI-detection and plagiarism checking for publishers.
 - [Pangram](https://www.pangram.com) - Commercial AI-text classifier with a published technical report and independent academic evaluations of its error rates.
 - [Binoculars](https://github.com/ahans30/Binoculars) - Open-source, zero-shot detector that contrasts how two related language models score the same text (ICML 2024).
